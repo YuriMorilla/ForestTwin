@@ -1,7 +1,7 @@
 # ForestTwin AI 🌲
 
 Protótipo (MVP) de plataforma de monitoramento inteligente para florestas
-plantadas de eucalipto. **Este não é o produto final** — é um protótipo
+plantadas de eucalipto. — é um protótipo
 visual para demonstração, com dados 100% simulados (porém coerentes).
 
 ## Como executar localmente
